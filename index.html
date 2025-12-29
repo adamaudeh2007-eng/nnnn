@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DanHjælp – professionelt havearbejde i Nordsjælland og København. Hækkeklipning, græsslåning, ukrudt & bede, beskæring, oprydning og bortkørsel af haveaffald. Hurtig respons, fast pris muligt og faktura. ⭐ 5.0 på Handyhand." />
+  <title>DanHjælp – Havearbejde i Nordsjælland</title>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DanHjælp – Havearbejde i Nordsjælland" />
+  <meta property="og:description" content="Hækkeklipning, græsslåning, ukrudt & bede, beskæring, oprydning og bortkørsel af haveaffald. Hurtig respons, fast pris muligt og faktura." />
+  <meta property="og:image" content="https://example.com/og.jpg" />
+  <meta property="og:locale" content="da_DK" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DanHjælp – Havearbejde i Nordsjælland" />
+  <meta name="twitter:description" content="Havearbejde i Nordsjælland – hurtigt og ordentligt. Ring og få et tilbud." />
+  <meta name="twitter:image" content="https://example.com/og.jpg" />
+
+  <style>
+    :root{
+      --green:#28a745;
+      --green-dark:#1e7e34;
+      --green-light:#48c766;
+      --green-soft:#e8f5e9;
+      --green-hover:#218838;
+      --green-gradient: linear-gradient(135deg, #28a745 0%, #1e7e34 100%);
+      --text:#212529;
+      --muted:#6c757d;
+      --bg:#ffffff;
+      --card:#ffffff;
+      --border:#dee2e6;
+      --shadow: 0 4px 20px rgba(0,0,0,.08);
+      --shadow-lg: 0 10px 40px rgba(0,0,0,.12);
+      --shadow-hover: 0 8px 30px rgba(0,0,0,.15);
+      --radius: 20px;
+      --radius-sm: 14px;
+      --max: 1200px;
+    }
+
+    *{ box-sizing:border-box; }
+    html{ scroll-behavior:smooth; }
+    body{
+      margin:0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:var(--bg);
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    a{ color:inherit; text-decoration:none; }
+    .container{ width:min(var(--max), 92vw); margin:0 auto; }
+
+    /* Header */
+    .header{
+      position:sticky; top:0; z-index:50;
+      background:rgba(255,255,255,.98);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom:1px solid rgba(0,0,0,.06);
+      box-shadow: 0 2px 10px rgba(0,0,0,.03);
+    }
+    .header-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:16px 0;
+      gap:12px;
+    }
+    .brand{
+      display:flex; align-items:center;
+    }
+    .brand-logo{
+      height:48px;
+      width:auto;
+      object-fit:contain;
+      display:block;
+      max-width:180px;
+    }
+    .actions{
+      display:flex; gap:10px; align-items:center;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 20px;
+      border-radius:999px;
+      border:2px solid var(--green);
+      font-weight:700;
+      font-size:15px;
+      transition:all .2s ease;
+      cursor:pointer;
+      white-space:nowrap;
+      outline:none;
+    }
+    .btn:focus-visible{
+      outline:3px solid rgba(40,167,69,.3);
+      outline-offset:2px;
+    }
+    .btn.primary{ 
+      background: var(--green-gradient);
+      color:#fff; 
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(40, 167, 69, .25);
+    }
+    .btn.primary:hover{ 
+      background: var(--green-hover);
+      transform:translateY(-2px);
+      box-shadow: 0 6px 16px rgba(40, 167, 69, .35);
+    }
+    .btn.primary:active{ transform:translateY(0); }
+    .btn.ghost{ background:#fff; color:var(--green); }
+    .btn.ghost:hover{ 
+      background:var(--green-soft);
+      transform:translateY(-1px);
+    }
+    .btn.small{ padding:10px 16px; font-size:14px; }
+
+    /* Hero */
+    .hero{
+      padding:80px 0 50px;
+      background: linear-gradient(to bottom, rgba(232, 245, 233, 0.3), transparent);
+      position:relative;
+    }
+    .hero__inner{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .hero__content{
+      text-align:left;
+    }
+    .hero h1{
+      font-size: clamp(38px, 5.5vw, 68px);
+      line-height:1.05;
+      margin:0 0 20px;
+      text-align:left;
+      letter-spacing:-1px;
+      font-weight:900;
+      background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero p{
+      margin:0 0 28px;
+      max-width:760px;
+      text-align:left;
+      color:var(--muted);
+      font-size: clamp(17px, 1.8vw, 20px);
+      line-height:1.6;
+    }
+    .hero__image-wrapper{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+    .hero__image{
+      width:100%;
+      max-width:600px;
+      border-radius:24px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.15);
+      border: 1px solid rgba(0,0,0,.06);
+    }
+    .hero-trust{
+      text-align:center;
+      margin:0 auto 24px;
+      font-size:16px;
+      font-weight:700;
+      color:var(--text);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      flex-wrap:wrap;
+    }
+    .hero-trust .stars{
+      color:#ffa500;
+      font-size:18px;
+      letter-spacing:2px;
+    }
+    .hero-cta{
+      display:flex; gap:14px; justify-content:center; flex-wrap:wrap;
+      margin-bottom:28px;
+    }
+    .chips{
+      display:grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      gap:16px;
+      margin: 24px auto 0;
+    }
+    .chip{
+      background:var(--card);
+      border:1px solid var(--border);
+      box-shadow: var(--shadow);
+      border-radius:16px;
+      padding:20px 16px;
+      text-align:center;
+      font-weight:700;
+      transition:all .2s ease;
+    }
+    .chip:hover{
+      transform:translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color:var(--green-soft);
+    }
+    .chip span{
+      display:block;
+      font-weight:600;
+      color:var(--muted);
+      font-size:13px;
+      margin-top:8px;
+    }
+
+    /* Sections */
+    section{ padding:64px 0; }
+    .section-title{
+      text-align:center;
+      margin:0 0 12px;
+      font-size: clamp(28px, 3.5vw, 44px);
+      letter-spacing:-.4px;
+      font-weight:800;
+    }
+    .section-sub{
+      text-align:center;
+      margin:0 auto 36px;
+      max-width:780px;
+      color:var(--muted);
+      font-size:17px;
+      line-height:1.6;
+    }
+
+    /* How it works */
+    .steps{
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap:24px;
+      align-items:stretch;
+      margin-top:28px;
+    }
+    .step{
+      text-align:center;
+      padding:28px 20px;
+      border-radius:var(--radius);
+      transition:all .2s ease;
+    }
+    .step:hover{
+      transform:translateY(-4px);
+    }
+    .step .num{
+      width:64px; height:64px;
+      border-radius:999px;
+      margin:0 auto 16px;
+      display:grid; place-items:center;
+      background: var(--green);
+      color:#fff;
+      font-weight:900;
+      font-size:24px;
+      box-shadow: 0 6px 20px rgba(40, 167, 69, .3);
+      transition:all .2s ease;
+    }
+    .step:hover .num{
+      transform:scale(1.05);
+      box-shadow: 0 8px 24px rgba(40, 167, 69, .4);
+    }
+    .step h3{ margin:0 0 8px; font-size:20px; font-weight:700; }
+    .step p{ margin:0; color:var(--muted); line-height:1.6; }
+
+    /* Cards / grids */
+    .grid-3{
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap:20px;
+    }
+    .grid-2{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap:20px;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:24px;
+      box-shadow: var(--shadow);
+      transition:all .2s ease;
+    }
+    .card:hover{
+      transform:translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color:var(--green-soft);
+    }
+    .card h3{ margin:0 0 8px; font-weight:700; }
+    .card p{ margin:0; color:var(--muted); line-height:1.6; }
+
+    /* Why choose */
+    .why{
+      display:grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      gap:20px;
+      margin-top:28px;
+    }
+    .why .card{ text-align:center; }
+    .why .kicker{
+      font-weight:800;
+      margin-bottom:8px;
+      font-size:18px;
+      color:var(--green);
+    }
+
+    /* Popular tasks */
+    .tasks{
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap:20px;
+      margin-top:28px;
+    }
+    .task{
+      border-radius:16px;
+      padding:24px 20px;
+      background:#fff;
+      border:1px solid var(--border);
+      box-shadow: var(--shadow);
+      text-align:center;
+      font-weight:700;
+      font-size:17px;
+      transition:all .2s ease;
+    }
+    .task:hover{
+      transform:translateY(-3px);
+      box-shadow: var(--shadow-hover);
+      border-color:var(--green-soft);
+    }
+
+    /* About short */
+    .about-short{
+      background:var(--green-soft);
+      border-radius:var(--radius);
+      padding:32px;
+      text-align:center;
+      max-width:800px;
+      margin:0 auto;
+      border:1px solid rgba(45,134,89,.15);
+    }
+    .about-short p{
+      margin:0;
+      font-size:18px;
+      line-height:1.7;
+      color:var(--text);
+    }
+
+    /* Coverage Section */
+    .coverage {
+      padding: 72px 0;
+      background: #ffffff;
+    }
+    .coverage__inner {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .coverage__pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(45, 134, 89, 0.10);
+      color: #2d8659;
+      border: 1px solid rgba(45, 134, 89, 0.25);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+    .coverage h2 {
+      font-size: clamp(28px, 3vw, 44px);
+      line-height: 1.1;
+      margin: 0 0 12px;
+      color: #111;
+      font-weight: 800;
+    }
+    .coverage__lead {
+      margin: 0 0 22px;
+      color: #444;
+      font-size: 16px;
+      line-height: 1.6;
+      max-width: 52ch;
+    }
+    .coverage__cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .coverage__card {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 16px;
+      padding: 14px 14px;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.06);
+    }
+    .coverage__cardTitle {
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+    .coverage__cardText {
+      color: #555;
+      line-height: 1.5;
+      font-size: 14px;
+      margin: 0;
+    }
+    .coverage__badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 22px;
+    }
+    .coverage__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid #e6e6e6;
+      background: #fafafa;
+      color: #333;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .coverage__cta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .coverage__right {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+    }
+    .coverage__image {
+      width: 100%;
+      max-width: 520px;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 22px;
+      box-shadow: 0 18px 50px rgba(0,0,0,0.12);
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+    .coverage__map {
+      width: 100%;
+      max-width: 520px;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      border-radius: 22px;
+      box-shadow: 0 18px 50px rgba(0,0,0,0.12);
+      border: 1px solid rgba(0,0,0,0.06);
+      background: #fff;
+    }
+    .coverage__map-placeholder {
+      width: 100%;
+      max-width: 520px;
+      aspect-ratio: 1 / 1;
+      background: linear-gradient(135deg, var(--green-soft) 0%, #d4e8dc 100%);
+      border-radius: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Cookie Banner */
+    .cookie-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #fff;
+      border-top: 1px solid rgba(0,0,0,.1);
+      box-shadow: 0 -4px 20px rgba(0,0,0,.1);
+      padding: 20px;
+      z-index: 100;
+      display: none;
+    }
+    .cookie-banner.show {
+      display: block;
+    }
+    .cookie-banner__inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .cookie-banner__text {
+      flex: 1;
+      min-width: 250px;
+      font-size: 14px;
+      color: #333;
+      line-height: 1.6;
+    }
+    .cookie-banner__text a {
+      color: var(--green);
+      text-decoration: underline;
+    }
+    .cookie-banner__actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .cookie-banner .btn {
+      padding: 10px 18px;
+      font-size: 14px;
+    }
+
+    /* About + pricing */
+    .about-wrap{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:24px;
+      align-items:stretch;
+      margin-top:28px;
+    }
+    .list{
+      margin:12px 0 0; padding-left:20px; color:var(--muted);
+      line-height:1.8;
+    }
+    .list li{ margin-bottom:6px; }
+    .price-list{
+      display:grid; gap:12px; margin-top:12px;
+    }
+    .price-item{
+      display:flex; justify-content:space-between; gap:16px;
+      padding:16px 20px;
+      border-radius:14px;
+      background:var(--green-soft);
+      border:1px solid rgba(40, 167, 69, .2);
+      font-weight:700;
+      transition:all .2s ease;
+    }
+    .price-item:hover{
+      transform:translateX(4px);
+      border-color:var(--green);
+    }
+    .price-item span{
+      font-weight:700; color:var(--muted);
+    }
+    .fineprint{ color:var(--muted); font-size:13px; margin-top:12px; line-height:1.6; }
+
+    /* Reviews */
+    .reviews-wrap{
+      background: var(--green-soft);
+      border-top:1px solid rgba(0,0,0,.05);
+      border-bottom:1px solid rgba(0,0,0,.05);
+    }
+    .reviews-head{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap:16px; flex-wrap:wrap;
+      margin-bottom:20px;
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:12px 18px;
+      border-radius:999px;
+      background:#fff;
+      border:1px solid rgba(0,0,0,.08);
+      box-shadow: var(--shadow);
+      font-weight:900;
+    }
+    .stars{ letter-spacing:2px; color:#ffa500; font-size:18px; }
+    .source{
+      color:var(--muted);
+      font-size:14px;
+      margin-top:8px;
+      font-weight:600;
+    }
+    .review-card{
+      display:flex; flex-direction:column; gap:12px;
+      min-height:200px;
+    }
+    .review-top{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:10px;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .review-name{
+      font-weight:900; color:var(--text);
+    }
+    .review-text{
+      margin:0;
+      color:var(--text);
+      font-style:italic;
+      line-height:1.6;
+      flex:1;
+    }
+    .review-meta{
+      margin-top:auto;
+      color:var(--green);
+      font-weight:900;
+      font-size:14px;
+    }
+
+    /* CTA */
+    .cta{
+      background: var(--green-gradient);
+      color:#fff;
+      border-radius:24px;
+      padding:56px 24px;
+      text-align:center;
+      box-shadow: var(--shadow-lg);
+      position:relative;
+    }
+    .cta h2{ margin:0 0 12px; font-size: clamp(28px, 3.5vw, 42px); font-weight:800; position:relative; z-index:1; }
+    .cta p{ margin:0 0 28px; opacity:.95; font-size:18px; position:relative; z-index:1; }
+    .cta .hero-cta{ position:relative; z-index:1; }
+    .cta .btn{ border-color:#fff; }
+    .cta .btn.primary{ background:#fff; color:var(--green); }
+    .cta .btn.primary:hover{ background:#f8f8f8; }
+    .cta .btn.ghost{ background:transparent; color:#fff; }
+    .cta .btn.ghost:hover{ background:rgba(255,255,255,.15); }
+
+    /* FAQ */
+    details{
+      background:#fff;
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:20px 24px;
+      box-shadow: var(--shadow);
+      transition:all .2s ease;
+    }
+    details:hover{
+      border-color:var(--green-soft);
+      box-shadow: var(--shadow-hover);
+    }
+    details[open]{
+      border-color:var(--green);
+      background:var(--green-soft);
+    }
+    details + details{ margin-top:16px; }
+    summary{
+      cursor:pointer;
+      font-weight:900;
+      list-style:none;
+      position:relative;
+      padding-right:36px;
+      font-size:18px;
+      color:var(--text);
+      transition:color .3s ease;
+    }
+    details[open] summary{
+      color:var(--green-dark);
+      margin-bottom:10px;
+    }
+    summary:hover{
+      color:var(--green);
+    }
+    summary::-webkit-details-marker{ display:none; }
+    summary::marker{ display:none; }
+    summary::after{
+      content:"+";
+      position:absolute; right:0; top:0;
+      font-weight:900;
+      font-size:24px;
+      color:var(--green);
+      transition:transform .2s ease;
+    }
+    details[open] summary::after{ 
+      content:"–";
+      transform:rotate(180deg);
+    }
+    details p{ 
+      margin:12px 0 0; 
+      color:var(--muted); 
+      line-height:1.7;
+      padding-left:0;
+    }
+
+    /* Contact */
+    .contact-grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:24px;
+      margin-top:28px;
+      align-items:start;
+      justify-items:center;
+    }
+    .contact-row{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap:20px;
+      width:100%;
+    }
+    .contact-mini{
+      text-align:center;
+      padding:24px;
+      border-radius:20px;
+      background:#fff;
+      border:1px solid rgba(0,0,0,.08);
+      box-shadow: var(--shadow);
+      transition:all .2s ease;
+    }
+    .contact-mini:hover{
+      transform:translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+    .contact-mini h3{ margin:0 0 10px; font-size:18px; }
+    .contact-mini a{ 
+      color:var(--green); 
+      font-weight:900; 
+      text-decoration:none;
+      font-size:18px;
+      transition:color .2s ease;
+    }
+    .contact-mini a:hover{
+      color:var(--green-dark);
+    }
+    .contact-mini a:focus-visible{
+      outline:3px solid rgba(45,134,89,.3);
+      outline-offset:2px;
+      border-radius:4px;
+    }
+    .form{
+      width:min(600px, 100%);
+      background: var(--green-soft);
+      border:1px solid rgba(40,167,69,.2);
+      border-radius:24px;
+      padding:32px;
+      box-shadow: var(--shadow);
+    }
+    label{ 
+      display:block; 
+      font-weight:900; 
+      margin:16px 0 10px; 
+      font-size:15px;
+      color:var(--text);
+    }
+    label:first-child{ margin-top:0; }
+    input, textarea{
+      width:100%;
+      padding:14px 16px;
+      border-radius:14px;
+      border:2px solid rgba(0,0,0,.12);
+      outline:none;
+      font:inherit;
+      background:#fff;
+      font-size:15px;
+      transition:all .2s ease;
+    }
+    input:focus, textarea:focus{
+      border-color: var(--green);
+      box-shadow: 0 0 0 4px rgba(40,167,69,.15);
+    }
+    textarea{ min-height:140px; resize:vertical; }
+    .form .btn{ 
+      width:100%; 
+      margin-top:20px; 
+      padding:16px 20px;
+      font-size:16px;
+    }
+    .form .fineprint{
+      margin-top:16px;
+      text-align:center;
+    }
+
+    /* Footer */
+    footer{
+      background: var(--green-gradient) !important;
+      color:#fff !important;
+      padding:40px 0;
+      margin-top:48px;
+      text-align:center;
+    }
+    footer *{
+      color:#fff !important;
+    }
+    footer .small{ 
+      color:#fff !important; 
+      margin-top:8px; 
+      font-size:14px;
+      line-height:1.6;
+    }
+    footer a{
+      color:#fff !important;
+      transition:opacity .2s ease;
+    }
+    footer a:hover{
+      opacity:0.8;
+      color:#fff !important;
+    }
+    footer div{
+      color:#fff !important;
+    }
+
+    /* Sticky mobile bar */
+    .mobile-bar{
+      display:none;
+      position:fixed;
+      left:0; right:0; bottom:0;
+      background:rgba(255,255,255,.98);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-top:1px solid rgba(0,0,0,.1);
+      padding:12px;
+      z-index:60;
+      box-shadow: 0 -4px 20px rgba(0,0,0,.1);
+    }
+    .mobile-bar .inner{
+      display:flex; gap:12px;
+    }
+    .mobile-bar .btn{ 
+      flex:1; 
+      padding:14px 20px;
+      font-size:16px;
+      font-weight:800;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .chips{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .steps{ grid-template-columns:1fr; }
+      .why{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .tasks{ grid-template-columns: 1fr; }
+      .grid-3{ grid-template-columns:1fr; }
+      .about-wrap{ grid-template-columns:1fr; }
+      .contact-row{ grid-template-columns:1fr; }
+      .hero__inner{ grid-template-columns:1fr; text-align:center; }
+      .hero__content{ text-align:center; }
+      .hero h1{ text-align:center; }
+      .hero p{ text-align:center; margin:0 auto 28px; }
+      .hero-trust{ justify-content:center !important; }
+      .hero-cta{ justify-content:center !important; }
+      .coverage__inner{ grid-template-columns:1fr; }
+      .coverage__cards{ grid-template-columns:1fr; }
+      .coverage__image{ max-width:100%; }
+      .coverage__map{ max-width:100%; }
+      .cookie-banner__inner{ flex-direction:column; text-align:center; }
+      .cookie-banner__actions{ width:100%; }
+      .cookie-banner__actions .btn{ flex:1; }
+      .mobile-bar{ display:block; }
+      body{ padding-bottom:80px; }
+      section{ padding:48px 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="./images/Danhjælp_ApS_Logo_Design-removebg-preview-removebg-preview.png" alt="DanHjælp logo" class="brand-logo">
+      </div>
+      <div class="actions">
+        <a class="btn primary small" href="tel:+4527282391" aria-label="Ring DanHjælp nu">Ring nu</a>
+        <a class="btn ghost small" href="#kontakt" aria-label="Få et tilbud">Få tilbud</a>
+      </div>
+    </div>
+  </header>
+
+    <!-- Hero -->
+    <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__content">
+            <h1>Havearbejde i Nordsjælland – hurtigt og ordentligt</h1>
+            <p>
+              Hækkeklipning, græsslåning, ukrudt &amp; bede, beskæring, oprydning og bortkørsel af haveaffald
+              – fast pris eller timepris efter aftale. Hurtig respons.
+            </p>
+
+            <div class="hero-trust" style="justify-content:flex-start;">
+              <span class="stars">⭐⭐⭐⭐⭐</span>
+              <span>5.0 på Handyhand</span>
+              <span style="color:var(--muted);">·</span>
+              <span>(30+) anmeldelser</span>
+            </div>
+
+            <div class="hero-cta" style="justify-content:flex-start;">
+              <a class="btn primary" href="tel:+4527282391" aria-label="Ring DanHjælp nu">Ring nu</a>
+              <a class="btn ghost" href="#kontakt" aria-label="Få et tilbud">Få tilbud</a>
+              <a class="btn ghost" href="sms:+4527282391" aria-label="Send SMS til DanHjælp">Send SMS</a>
+            </div>
+
+            <div class="chips" aria-label="Fordele" style="margin-top:32px;">
+              <div class="chip">Hurtig respons <span>Vi svarer hurtigt</span></div>
+              <div class="chip">Fast pris muligt <span>Klar pris før start</span></div>
+              <div class="chip">Vi rydder op efter os <span>Rent og pænt</span></div>
+              <div class="chip">Faktura muligt <span>Til virksomheder</span></div>
+            </div>
+          </div>
+          <div class="hero__image-wrapper">
+            <img src="./images/hero.jpg.png" alt="DanHjælp team ved arbejde" class="hero__image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div style="display:none; width:100%; max-width:600px; aspect-ratio:4/3; background:linear-gradient(135deg, var(--green-soft) 0%, #d4e8dc 100%); border-radius:24px; align-items:center; justify-content:center; color:var(--muted); font-weight:600;">
+              <span>Team billede placeholder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="saadan" aria-label="Sådan fungerer det">
+      <div class="container">
+        <h2 class="section-title">Sådan fungerer det</h2>
+        <p class="section-sub">Nemt og uden bøvl – du får en klar aftale før vi går i gang.</p>
+
+        <div class="steps">
+          <div class="step">
+            <div class="num">1</div>
+            <h3>Send billeder / beskrivelse</h3>
+            <p>Kontakt os med billeder eller en kort beskrivelse af opgaven.</p>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h3>Du får en pris</h3>
+            <p>Vi giver dig et klart og ærligt tilbud – fast pris eller timepris.</p>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h3>Vi kommer og klarer det</h3>
+            <p>Professionel udførelse til aftalt tid – og vi rydder op efter os.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why choose -->
+    <section id="hvorfor" aria-label="Hvorfor vælge DanHjælp">
+      <div class="container">
+        <h2 class="section-title">Hvorfor vælge DanHjælp</h2>
+        <p class="section-sub">Du får ordentlig kommunikation, en fair pris og et resultat der spiller.</p>
+
+        <div class="why">
+          <div class="card">
+            <div class="kicker">Fast pris</div>
+            <p>Klare priser uden skjulte omkostninger.</p>
+          </div>
+          <div class="card">
+            <div class="kicker">Hurtig respons</div>
+            <p>Vi svarer hurtigt på henvendelser.</p>
+          </div>
+          <div class="card">
+            <div class="kicker">Ordentlig kommunikation</div>
+            <p>Du er altid informeret om processen.</p>
+          </div>
+          <div class="card">
+            <div class="kicker">Faktura muligt</div>
+            <p>Professionel fakturering til virksomheder.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular tasks -->
+    <section id="opgaver" aria-label="Populære opgaver">
+      <div class="container">
+        <h2 class="section-title">Populære opgaver</h2>
+        <p class="section-sub">Det her er det folk typisk bestiller – men vi kan meget mere.</p>
+
+        <div class="tasks">
+          <div class="task">Hækkeklipning</div>
+          <div class="task">Græsslåning</div>
+          <div class="task">Ukrudt &amp; bede</div>
+          <div class="task">Beskæring af buske/træer</div>
+          <div class="task">Oprydning i have</div>
+          <div class="task">Bortkørsel af haveaffald</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coverage Section -->
+    <section class="coverage" aria-label="Dækningsområde">
+      <div class="coverage__inner">
+        <div>
+          <div class="coverage__pill">📍 Nordsjælland & København</div>
+          <h2>Vi dækker hele Nordsjælland og København</h2>
+          <p class="coverage__lead">
+            DanHjælp er din lokale partner til havearbejde. Vi kommer hurtigt ud, kommunikerer tydeligt og rydder altid op efter os.
+          </p>
+          <div class="coverage__cards">
+            <div class="coverage__card">
+              <div class="coverage__cardTitle">Hurtig respons</div>
+              <p class="coverage__cardText">Vi svarer hurtigt på henvendelser og kan ofte komme samme eller næste dag.</p>
+            </div>
+            <div class="coverage__card">
+              <div class="coverage__cardTitle">Ordentlig kommunikation</div>
+              <p class="coverage__cardText">Du er altid informeret om processen og får en klar aftale før start.</p>
+            </div>
+          </div>
+          <div class="coverage__badges">
+            <div class="coverage__badge">✅ Fast pris muligt</div>
+            <div class="coverage__badge">✅ Faktura muligt</div>
+            <div class="coverage__badge">✅ Vi rydder op efter os</div>
+          </div>
+          <div class="coverage__cta">
+            <a class="btn primary" href="tel:+4527282391" aria-label="Ring DanHjælp nu">Ring nu</a>
+            <a class="btn ghost" href="#kontakt" aria-label="Få et tilbud">Få tilbud</a>
+          </div>
+        </div>
+        <div class="coverage__right">
+          <img src="./images/danmark.jpg" alt="Dækningsområde: Nordsjælland og København" class="coverage__map" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="coverage__map-placeholder" style="display:none;">
+            <span>Kort placeholder</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About + pricing -->
+    <section id="om" aria-label="Om DanHjælp og priser">
+      <div class="container">
+        <h2 class="section-title">Om DanHjælp</h2>
+        <p class="section-sub">
+          Vi er lokale i Nordsjælland og fokuserer på hurtig hjælp, god kommunikation og et pænt resultat.
+        </p>
+
+        <div class="about-wrap">
+          <div class="card">
+            <h3>Hvem er vi?</h3>
+            <p>
+              DanHjælp drives af Adam. Vi hjælper med havearbejde og oprydning – hurtigt, ordentligt og uden bøvl.
+            </p>
+            <ul class="list">
+              <li><strong>Områder:</strong> Nordsjælland (Helsinge, Hillerød, Frederiksværk, Græsted, Gilleleje, Hornbæk m.fl.) og København</li>
+              <li><strong>Service:</strong> Hækkeklipning, græsslåning, ukrudt, beskæring, oprydning, bortkørsel af haveaffald</li>
+              <li><strong>Betaling:</strong> Fast pris eller timepris – faktura muligt til virksomheder</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Priseksempler (fra)</h3>
+            <div class="price-list">
+              <div class="price-item">Græsslåning <span>fra 400 kr</span></div>
+              <div class="price-item">Hækkeklipning <span>fra 800 kr</span></div>
+              <div class="price-item">Oprydning i have <span>fra 1.000 kr</span></div>
+              <div class="price-item">Bortkørsel af haveaffald <span>fra 1.200 kr</span></div>
+            </div>
+            <div class="fineprint">
+              *Fra-priser er vejledende og afhænger af mængde, adgang og afstand. Du får altid en klar aftale før start.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews-wrap" id="anmeldelser" aria-label="Hvad kunder siger">
+      <div class="container">
+        <div class="reviews-head">
+          <div>
+            <h2 class="section-title" style="text-align:left;margin-bottom:8px;">Hvad kunder siger</h2>
+            <div class="source">Kilde: Handyhand</div>
+          </div>
+          <div class="badge" title="Baseret på Handyhand">
+            <span class="stars">★★★★★</span>
+            <span>5.0</span>
+            <span style="color:var(--muted);font-weight:800;">(30+ anmeldelser)</span>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card review-card">
+            <div class="review-top">
+              <div><span class="review-name">Lisbet S.</span> · <span>★★★★★</span></div>
+              <div>09.09.2025</div>
+            </div>
+            <p class="review-text">"Søde, hurtige og effektive – absolut i orden. Kan kun give min bedste anbefaling."</p>
+            <div class="review-meta">— Handyhand</div>
+          </div>
+
+          <div class="card review-card">
+            <div class="review-top">
+              <div><span class="review-name">Susanne B.</span> · <span>★★★★★</span></div>
+              <div>25.08.2025</div>
+            </div>
+            <p class="review-text">"Arbejdet blev udført til punkt og prikke!"</p>
+            <div class="review-meta">— Handyhand</div>
+          </div>
+
+          <div class="card review-card">
+            <div class="review-top">
+              <div><span class="review-name">Rosa Falk B.</span> · <span>★★★★★</span></div>
+              <div>07.08.2025</div>
+            </div>
+            <p class="review-text">"Top flinke, hurtige, punktlige og effektive fyre. Vil helt sikkert hyre dem igen!"</p>
+            <div class="review-meta">— Handyhand</div>
+          </div>
+
+          <div class="card review-card">
+            <div class="review-top">
+              <div><span class="review-name">Tomas S.</span> · <span>★★★★★</span></div>
+              <div>28.07.2025</div>
+            </div>
+            <p class="review-text">"God oplevelse. Kom til tiden og udførte opgaven perfekt."</p>
+            <div class="review-meta">— Handyhand</div>
+          </div>
+
+          <div class="card review-card">
+            <div class="review-top">
+              <div><span class="review-name">Anne F.</span> · <span>★★★★★</span></div>
+              <div>22.07.2025</div>
+            </div>
+            <p class="review-text">"Klarede det hele så fint til tiden og alt."</p>
+            <div class="review-meta">— Handyhand</div>
+          </div>
+
+          <div class="card review-card">
+            <div class="review-top">
+              <div><span class="review-name">Lotte M.</span> · <span>★★★★★</span></div>
+              <div>15.07.2025</div>
+            </div>
+            <p class="review-text">"Adam var super sød, imødekommende og hårdtarbejdende. En klar anbefaling herfra."</p>
+            <div class="review-meta">— Handyhand</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section aria-label="Klar til at få hjælp">
+      <div class="container">
+        <div class="cta">
+          <h2>Klar til at få hjælp?</h2>
+          <p>Ring os op eller send en besked – vi svarer hurtigt!</p>
+          <div class="hero-cta" style="margin:0;">
+            <a class="btn primary" href="tel:+4527282391" aria-label="Ring DanHjælp nu">Ring nu</a>
+            <a class="btn ghost" href="sms:+4527282391" aria-label="Send SMS til DanHjælp">Send SMS</a>
+            <a class="btn ghost" href="#kontakt" aria-label="Få et tilbud">Få tilbud</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-label="Ofte stillede spørgsmål">
+      <div class="container">
+        <h2 class="section-title">Ofte stillede spørgsmål</h2>
+        <p class="section-sub">Her er de typiske spørgsmål – skriv eller ring hvis du vil have et hurtigt svar.</p>
+
+        <details>
+          <summary>Hvad koster havearbejde?</summary>
+          <p>Det afhænger af opgaven og mængden. Vi giver altid en klar pris før start (fast pris eller timepris efter aftale).</p>
+        </details>
+
+        <details>
+          <summary>Hvor hurtigt kan I komme?</summary>
+          <p>Ofte hurtigt – især hvis du sender billeder/tekst med det samme. Ring eller send SMS, så finder vi en tid.</p>
+        </details>
+
+        <details>
+          <summary>Skal jeg selv købe affaldssække/udstyr?</summary>
+          <p>Nej, vi kan tage det med. Skriv hvad du har, så aftaler vi det nemt.</p>
+        </details>
+
+        <details>
+          <summary>Tager I haveaffald med?</summary>
+          <p>Ja – vi kan både rydde op og bortkøre haveaffald. Pris afhænger af mængde og type.</p>
+        </details>
+
+        <details>
+          <summary>Kan jeg få faktura?</summary>
+          <p>Ja, faktura er muligt – især til virksomheder.</p>
+        </details>
+
+        <details>
+          <summary>Hvilke områder kører I i?</summary>
+          <p>Nordsjælland (bl.a. Helsinge, Hillerød, Frederiksværk, Græsted, Gilleleje, Hornbæk m.fl.) og København.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="kontakt" aria-label="Kontakt os">
+      <div class="container">
+        <h2 class="section-title">Kontakt os</h2>
+        <p class="section-sub">Ring, SMS eller skriv – jo mere info, jo hurtigere kan vi give en pris.</p>
+
+        <div class="contact-grid">
+          <div class="contact-row">
+            <div class="contact-mini">
+              <h3>Telefon</h3>
+              <a href="tel:+4527282391" aria-label="Ring DanHjælp">27 28 23 91</a>
+              <div class="source" style="margin-top:10px;">Du kan også sende SMS på 27 28 23 91</div>
+            </div>
+            <div class="contact-mini">
+              <h3>Email</h3>
+              <a href="mailto:info@danhjælp.dk" aria-label="Send email til DanHjælp">info@danhjælp.dk</a>
+            </div>
+          </div>
+
+          <form class="form" onsubmit="return handleContactSubmit(event)" aria-label="Kontaktformular">
+            <label for="name">Navn *</label>
+            <input id="name" name="name" placeholder="Dit navn" required aria-required="true" />
+
+            <label for="phone">Telefon *</label>
+            <input id="phone" name="phone" type="tel" placeholder="Dit telefonnummer" required aria-required="true" />
+
+            <label for="message">Besked *</label>
+            <textarea id="message" name="message" placeholder="Hvad skal vi hjælpe med? (skriv gerne adresse/område og evt. mål/mængde)" required aria-required="true"></textarea>
+
+            <button class="btn primary" type="submit" aria-label="Send besked">Send besked</button>
+            <div class="fineprint">Når du trykker "Send besked", åbner vi din email-app med teksten klar (du kan også bare ringe/SMS).</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="color:#fff !important;">
+      <div style="font-weight:900;font-size:18px;color:#fff !important;">DanHjælp</div>
+      <div class="small" style="color:#fff !important;">Havearbejde i Nordsjælland</div>
+      <div class="small" style="margin-top:12px;color:#fff !important;">
+        <a href="tel:+4527282391" style="color:#fff !important;">27 28 23 91</a>
+        <span style="margin:0 12px;color:#fff !important;">·</span>
+        <a href="mailto:info@danhjælp.dk" style="color:#fff !important;">info@danhjælp.dk</a>
+      </div>
+      <div class="small" style="color:#fff !important;">Åbningstider: Mandag–Fredag 8:00–18:00 · Lørdag 9:00–15:00</div>
+      <div class="small" style="margin-top:16px;color:#fff !important;">
+        <a href="cookiepolitik.html" style="text-decoration:underline; margin:0 8px;color:#fff !important;">Cookiepolitik</a>
+        <span style="margin:0 8px;color:#fff !important;">·</span>
+        <a href="privatlivspolitik.html" style="text-decoration:underline; margin:0 8px;color:#fff !important;">Privatlivspolitik</a>
+      </div>
+      <div class="small" style="color:#fff !important;">© <span id="year"></span> DanHjælp. Alle rettigheder forbeholdes.</div>
+      <div class="small" style="margin-top:8px;color:#fff !important;">CVR: 45995429</div>
+    </div>
+  </footer>
+
+  <!-- Cookie Banner -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie samtykke">
+    <div class="cookie-banner__inner">
+      <div class="cookie-banner__text">
+        Vi bruger cookies for at forbedre din oplevelse. Ved at fortsætte accepterer du vores brug af cookies. 
+        <a href="cookiepolitik.html">Læs mere i vores cookiepolitik</a>.
+      </div>
+      <div class="cookie-banner__actions">
+        <button class="btn ghost" onclick="setCookieConsent('necessary')" aria-label="Kun nødvendige cookies">Kun nødvendige</button>
+        <button class="btn primary" onclick="setCookieConsent('all')" aria-label="Acceptér alle cookies">Acceptér alle</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile sticky bar -->
+  <div class="mobile-bar" aria-label="Hurtig kontakt">
+    <div class="container inner">
+      <a class="btn primary" href="tel:+4527282391" aria-label="Ring DanHjælp nu">Ring nu</a>
+      <a class="btn ghost" href="sms:+4527282391" aria-label="Send SMS til DanHjælp">SMS</a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Cookie Consent
+    function getCookieConsent() {
+      return localStorage.getItem('cookieConsent');
+    }
+
+    function setCookieConsent(consent) {
+      localStorage.setItem('cookieConsent', consent);
+      document.getElementById('cookieBanner').classList.remove('show');
+      
+      // Only activate analytics/marketing if "all" is accepted
+      if (consent === 'all') {
+        // Placeholder for analytics/marketing scripts
+        // Example: if (typeof gtag !== 'undefined') gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      }
+    }
+
+    // Show cookie banner if consent not given
+    if (!getCookieConsent()) {
+      document.getElementById('cookieBanner').classList.add('show');
+    }
+
+    // Check consent on page load and activate scripts accordingly
+    const consent = getCookieConsent();
+    if (consent === 'all') {
+      // Activate analytics/marketing scripts here
+      // Example: Load Google Analytics, Facebook Pixel, etc.
+    }
+
+
+    function handleContactSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !phone || !message) {
+        alert("Udfyld venligst alle felter.");
+        return false;
+      }
+
+      const subject = encodeURIComponent("Forespørgsel: Havearbejde (DanHjælp)");
+      const body = encodeURIComponent(
+        `Navn: ${name}\nTelefon: ${phone}\n\nBesked:\n${message}\n\n— sendt fra danhjælp hjemmeside`
+      );
+
+      window.location.href = `mailto:info@danhjælp.dk?subject=${subject}&body=${body}`;
+      return false;
+    }
+  </script>
+</body>
+</html>
